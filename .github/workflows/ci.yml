@@ -66,3 +66,4 @@ jobs:
           path: |
             client/dist
             server
+
